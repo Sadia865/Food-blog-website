@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie Haven | About</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1,h2,h3,h4 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-4 sm:px-6 md:px-16">
+      <div class="text-2xl font-bold text-red-800">Foodie Haven</div>
+      <nav>
+        <ul class="hidden md:flex space-x-6 text-gray-700 font-semibold">
+          <li><a href="index.html" class="hover:text-red-800 transition">Home</a></li>
+          <li><a href="recipes.html" class="hover:text-red-800 transition">Recipes</a></li>
+          <li><a href="about.html" class="text-red-800 border-b-2 border-red-800 pb-1 font-semibold">About</a></li>
+          <li><a href="contact.html" class="hover:text-red-800 transition">Contact</a></li>
+        </ul>
+        <div class="md:hidden">
+          <button id="mobile-menu-btn" class="text-gray-700 focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white px-4 py-2 space-y-2">
+      <a href="index.html" class="block text-gray-700 hover:text-red-800 transition">Home</a>
+      <a href="recipes.html" class="block text-gray-700 hover:text-red-800 transition">Recipes</a>
+      <a href="about.html" class="block text-red-800 font-semibold border-b-2 border-red-800 pb-1">About</a>
+      <a href="contact.html" class="block text-gray-700 hover:text-red-800 transition">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-cover bg-center h-64 sm:h-80 md:h-96" style="background-image: url('pexels-rajesh-tp-749235-1603901.jpg');">
+    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white text-center" data-aos="fade-down">About Foodie Haven</h1>
+    </div>
+  </section>
+
+  <!-- About Content -->
+  <section class="container mx-auto py-12 px-4 sm:px-6 md:px-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div data-aos="fade-right">
+        <img src="pexels-chanwalrus-958545.jpg" alt="About Foodie Haven" class="rounded-xl shadow-lg w-full">
+      </div>
+      <div data-aos="fade-left">
+        <h2 class="text-3xl sm:text-4xl font-bold text-red-800 mb-4">Our Story</h2>
+        <p class="text-gray-700 mb-4">Foodie Haven started with a simple idea: sharing delicious recipes that are easy to make at home. From classic dishes to modern twists, our goal is to inspire home cooks and make cooking enjoyable for everyone.</p>
+        <p class="text-gray-700 mb-4">We believe that cooking should be simple, fun, and accessible. Our team is passionate about testing recipes, sharing tips, and providing a variety of options to suit every taste and dietary preference.</p>
+        <p class="text-gray-700">Join our community of food lovers and explore a world of flavors with Foodie Haven!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white shadow-inner py-12 px-4 sm:px-6 md:px-16">
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-red-800 font-bold text-xl mb-2">Foodie Haven</h3>
+        <p class="text-gray-600">Sharing the joy of cooking with easy, tasty, and healthy recipes.</p>
+      </div>
+      <div>
+        <h4 class="text-red-800 font-semibold mb-2">Quick Links</h4>
+        <ul class="text-gray-600">
+          <li class="mb-1"><a href="index.html" class="hover:text-red-800 transition">Home</a></li>
+          <li class="mb-1"><a href="recipes.html" class="hover:text-red-800 transition">Recipes</a></li>
+          <li class="mb-1"><a href="about.html" class="hover:text-red-800 transition">About</a></li>
+          <li class="mb-1"><a href="contact.html" class="hover:text-red-800 transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-red-800 font-semibold mb-2">Follow Us</h4>
+        <ul class="flex space-x-4 text-gray-600 justify-center md:justify-start">
+          <li><a href="#" class="hover:text-red-800 transition">Instagram</a></li>
+          <li><a href="#" class="hover:text-red-800 transition">Facebook</a></li>
+          <li><a href="#" class="hover:text-red-800 transition">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="text-center text-gray-500 mt-8 text-sm sm:text-base">© 2025 Foodie Haven. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  </script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+
+</body>
+</html>
